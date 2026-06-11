@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Headlinr</string>
+    <string name="search">Search</string>
+    <string name="search_hint">Search headlines\u2026</string>
+    <string name="empty">No articles yet. Pull down to refresh.</string>
+    <string name="no_api_key">No API key configured. Set NEWSDATA_API_KEY and rebuild.</string>
+    <string name="err_invalid_key">Invalid API key (401). Check NEWSDATA_API_KEY.</string>
+    <string name="err_rate_limit">Rate limit reached (429). Try again shortly.</string>
+    <string name="err_empty">No results for this query.</string>
+    <string name="tags_fmt">Tags: %1$s</string>
+    <string name="ai_tags_fmt">AI tags: %1$s</string>
+    <string name="ai_summary_fmt">AI summary: %1$s</string>
+    <string name="sentiment_live">Sentiment of loaded stories \u2014 positive %1$d \u00b7 neutral %2$d \u00b7 negative %3$d</string>
+    <string name="sentiment_sample">Sentiment breakdown \u2014 sample (live sentiment requires a paid newsdata.io plan): positive 60%% \u00b7 neutral 30%% \u00b7 negative 10%%</string>
+</resources>
